@@ -1,0 +1,12 @@
+# TranslaPy — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# ── GUI framework ──────────────────────────────────────────────────────────────
+# PyQt5 provides all widgets, dialogs, toolbars, and the event loop.
+PyQt5>=5.15.0
+
+# ── Automatic translation ──────────────────────────────────────────────────────
+# Used for the "Sync Languages" feature (Google Translate API wrapper).
+# 4.0.0rc1 is the recommended stable release; later release candidates may have
+# connectivity issues with the unofficial endpoint.
+googletrans==4.0.0rc1

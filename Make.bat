@@ -1,0 +1,1 @@
+pyinstaller --windowed --icon=TranslaPy.ico TranslaPy.py
